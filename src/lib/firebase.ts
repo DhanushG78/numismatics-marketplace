@@ -3,13 +3,13 @@ import { getAuth } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyBHJy4nxrVFbW8aN3w_icufQFLrTdoRp0A",
-  authDomain: "numismatics-web-app.firebaseapp.com",
-  projectId: "numismatics-web-app",
-  storageBucket: "numismatics-web-app.firebasestorage.app",
-  messagingSenderId: "118555096262",
-  appId: "1:118555096262:web:073409fddac5b26ef313c7",
-  measurementId: "G-FWD1S4F3RT"
+  apiKey: "YOUR_API_KEY",
+  authDomain: "YOUR_AUTH_DOMAIN",
+  projectId: "YOUR_PROJECT_ID",
+  storageBucket: "YOUR_STORAGE_BUCKET",
+  messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
+  appId: "YOUR_APP_ID",
+  measurementId: "YOUR_MEASUREMENT_ID"
 };
 
 // Initialize Firebase only if it hasn't been initialized already (necessary for Next.js SSR)
